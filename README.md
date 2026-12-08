@@ -48,6 +48,7 @@ Na minha jornada como desenvolvedor Full Stack, busco aprender novas ferramentas
     <th align="center">Estrutura</th>
     <th align="center">Estilo</th>
     <th align="center">Interatividade</th>
+    <th align="center">Biblioteca</th>
     <th align="center">Tipagem</th>
     <th align="center">Versionamento</th>
     <th align="center">Colaboração</th>
@@ -56,6 +57,11 @@ Na minha jornada como desenvolvedor Full Stack, busco aprender novas ferramentas
     <td align="center" width="150"><br /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="52" height="52" alt="HTML5" /><br /><br /><strong>HTML5</strong><br /><br /></td>
     <td align="center" width="150"><br /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="52" height="52" alt="CSS3" /><br /><br /><strong>CSS3</strong><br /><br /></td>
     <td align="center" width="150"><br /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="52" height="52" alt="JavaScript" /><br /><br /><strong>JavaScript</strong><br /><br /></td>
+    <td align="center" width="150">
+  <br />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"
+       width="52" height="52" alt="React" /><br /><br />
+  <strong>React</strong><br /><br /></td>
     <td align="center" width="150"><br /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="52" height="52" alt="TypeScript" /><br /><br /><strong>TypeScript</strong><br /><br /></td>
     <td align="center" width="150"><br /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="52" height="52" alt="Git" /><br /><br /><strong>Git</strong><br /><br /></td>
     <td align="center" width="150"><br /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="52" height="52" alt="GitHub" /><br /><br /><strong>GitHub</strong><br /><br /></td>
@@ -65,6 +71,7 @@ Na minha jornada como desenvolvedor Full Stack, busco aprender novas ferramentas
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5" />
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css&amp;logoColor=white" alt="CSS3" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=111827" alt="JavaScript" />
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" />
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
